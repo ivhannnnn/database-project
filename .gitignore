@@ -1,6 +1,7 @@
 # Sensitive files
 db.php
 config.php
+db_connection.php
 google_config.php
 .env
 .env.*
