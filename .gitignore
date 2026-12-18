@@ -1,0 +1,22 @@
+# Sensitive files
+db.php
+config.php
+google_config.php
+.env
+.env.*
+!.env.example
+
+# Backups
+*.local-backup
+
+# Uploads
+uploads/receipts/*
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
